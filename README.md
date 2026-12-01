@@ -1,6 +1,9 @@
+## Scolcoin EVM 2026
+- info: https://github.com/scolcoin/Scolcoin_EVM_2026
+
 ## Scolcoin Wei Chain 2023
-- Info: https://github.com/scolcoin/Scolcoin-Chain
-- Node: https://github.com/scolcoin/ScolNetwork
+- Info: [https://github.com/scolcoin/Scolcoin-Chain
+- Node: https://github.com/scolcoin/ScolNetwork](https://github.com/scolcoin/Scolcoin_EVM_2026)
 
 ## Scolcoin Token Native Launch (8 Mayo 2024) 
 * link token: https://bscscan.com/token/0xc618f2d90655dbe11593298f1e225fdb69b4527c
