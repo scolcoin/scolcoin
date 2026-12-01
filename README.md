@@ -1,5 +1,6 @@
 ## Scolcoin EVM 2026
 - info: https://github.com/scolcoin/Scolcoin_EVM_2026
+- Hyperlane en Scolcoin: https://hyperlane.scolcoin.com/
 
 ## Scolcoin Wei Chain 2023
 - Info: [https://github.com/scolcoin/Scolcoin-Chain
